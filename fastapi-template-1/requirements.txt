@@ -1,0 +1,7 @@
+fastapi[all]
+uvicorn
+pydantic
+httpx
+pytest
+python-dotenv
+scikit-learn
